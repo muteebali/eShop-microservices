@@ -1,1 +1,5 @@
-<Solution />
+<Solution>
+  <Folder Name="/Services/Catalog/">
+    <Project Path="Services/Catalog/Catalog.API/Catalog.API.csproj" Id="52d1121c-21ff-4cf7-9a81-a6ad2bcdfdb9" />
+  </Folder>
+</Solution>
