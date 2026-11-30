@@ -7,7 +7,7 @@
         "ASPNETCORE_ENVIRONMENT": "Development"
       },
       "dotnetRunMessages": true,
-      "applicationUrl": "http://catalog-api.dev.localhost:5004"
+      "applicationUrl": "http://catalog-api.dev.localhost:5000"
     },
     "https": {
       "commandName": "Project",
@@ -16,7 +16,7 @@
         "ASPNETCORE_ENVIRONMENT": "Development"
       },
       "dotnetRunMessages": true,
-      "applicationUrl": "https://catalog-api.dev.localhost:7169;http://catalog-api.dev.localhost:5004"
+      "applicationUrl": "https://catalog-api.dev.localhost:5050;http://catalog-api.dev.localhost:5000"
     },
     "Container (Dockerfile)": {
       "commandName": "Docker",

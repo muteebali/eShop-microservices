@@ -1,5 +1,15 @@
 <Solution>
+  <Folder Name="/BuildingBlocks/">
+    <Project Path="BuildingBlocks/BuildingBlocks/BuildingBlocks.csproj" Id="d81075ad-35eb-40d1-9b43-0494034ed4fc" />
+  </Folder>
+  <Folder Name="/Services/" />
+  <Folder Name="/Services/Basket/" />
   <Folder Name="/Services/Catalog/">
     <Project Path="Services/Catalog/Catalog.API/Catalog.API.csproj" Id="52d1121c-21ff-4cf7-9a81-a6ad2bcdfdb9" />
   </Folder>
+  <Folder Name="/Services/Discount/" />
+  <Folder Name="/Services/Order/" />
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
 </Solution>
